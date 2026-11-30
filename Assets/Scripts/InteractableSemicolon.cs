@@ -13,6 +13,6 @@ public class InteractableSemicolon : InteractableObject
         KeyboardInput.ConsumeInteractInput();
         GameEvents.TriggerSemicolonPickup();
         
-        Destroy(gameObject);
+        SemicolonManager.Instance.ReturnToPool(gameObject);
     }
 }

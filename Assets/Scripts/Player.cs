@@ -99,8 +99,9 @@ public class Player : MonoBehaviour
     {
         Vector3 offset = new Vector3(0.2f, -0.3f, 0f);
         Vector3 spawnPosition = spriteRenderer.transform.position + offset;
-        Instantiate(Semicolon, spawnPosition, Quaternion.identity);
         
+        SemicolonManager.Instance.Spawn(spawnPosition, Quaternion.identity);
+
         HasSemicolon = false;
         SemicolonPlacement_.CheckSemicolonPlacement();
         GameEvents.TriggerSemicolonPlace();
