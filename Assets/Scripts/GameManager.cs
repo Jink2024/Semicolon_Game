@@ -12,7 +12,7 @@ public class GameManager : MonoBehaviour
         CanvasGroupDisplayer.Hide(GameOverScreen);
         CanvasGroupDisplayer.Hide(GameWonScreen);
         CanvasGroupDisplayer.Hide(PauseMenuPanel);
-        UI.UnSendText();
+        //UI.UnSendText();
     }
 
     private void OnEnable()

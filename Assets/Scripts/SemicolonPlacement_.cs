@@ -9,7 +9,7 @@ public class SemicolonPlacement_ : MonoBehaviour
     {
         if (!SemicolonPlacementBox.SemicolonInRightSpot)
         {
-            UI.SendText();
+            //UI.SendText();
         }
     }
     
