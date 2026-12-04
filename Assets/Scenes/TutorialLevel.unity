@@ -3763,7 +3763,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -4.8, y: 0.422}
+  m_AnchoredPosition: {x: -4.8, y: 0.438}
   m_SizeDelta: {x: 0.0381, y: 0.0427}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!4 &1089822456 stripped
@@ -7568,6 +7568,22 @@ PrefabInstance:
     - target: {fileID: 8006069241564633661, guid: bb5aedd227c26465b8e99f8dd89ef9e0, type: 3}
       propertyPath: m_Name
       value: PlayerCharacter
+      objectReference: {fileID: 0}
+    - target: {fileID: 8857722848331207159, guid: bb5aedd227c26465b8e99f8dd89ef9e0, type: 3}
+      propertyPath: m_Size.x
+      value: 4.21
+      objectReference: {fileID: 0}
+    - target: {fileID: 8857722848331207159, guid: bb5aedd227c26465b8e99f8dd89ef9e0, type: 3}
+      propertyPath: m_Size.y
+      value: 1.34
+      objectReference: {fileID: 0}
+    - target: {fileID: 8857722848331207159, guid: bb5aedd227c26465b8e99f8dd89ef9e0, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 63e9ec12e60ca4069b8d15fb69d9ac62, type: 3}
+    - target: {fileID: 8857722848331207159, guid: bb5aedd227c26465b8e99f8dd89ef9e0, type: 3}
+      propertyPath: m_WasSpriteAssigned
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
