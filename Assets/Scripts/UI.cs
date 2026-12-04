@@ -7,7 +7,6 @@ public class UI : MonoBehaviour
     public GameObject GuidanceCounselorText;
     //public PlayerName PlayerName;
     public TMP_Text playerOverHead;
-    
     public MistakeTracker MistakeTracker;
     
     [SerializeField] private GameObject pauseMenuPanel;
@@ -25,17 +24,10 @@ public class UI : MonoBehaviour
         GuidanceCounselorText.SetActive(false);
     }
     
-    
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         //PlayerName.InputYourName();
         playerOverHead.text = PlayerName.playername;
     }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    
 }

@@ -41,6 +41,7 @@ public class GameManager : MonoBehaviour
     {
         CanvasGroupDisplayer.Show(PauseMenuPanel); 
         PauseMenuPanel.transform.SetAsLastSibling();
+        UI.UnSendText();
     }
 
     private void GameResumed()

@@ -3,6 +3,8 @@ using Unity.Cinemachine;
 
 public class CameraSwitcher : MonoBehaviour
 {
+    public UI UI;
+    
     [Header("Virtual Cameras")]
     [SerializeField] private CinemachineCamera followCamera;
     [SerializeField] private CinemachineCamera stationaryCamera; 

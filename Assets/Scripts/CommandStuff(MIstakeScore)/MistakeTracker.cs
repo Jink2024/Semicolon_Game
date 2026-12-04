@@ -34,7 +34,7 @@ public class MistakeTracker : MonoBehaviour
 
         if (mistakeCounterText != null)
         {
-            mistakeCounterText.text = $"Mistakes: {wrongPlacementsCount}";
+            mistakeCounterText.text = $"{wrongPlacementsCount}";
         }
     }
 }

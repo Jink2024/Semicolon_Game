@@ -20,6 +20,7 @@ public class GameStateManager : MonoBehaviour
             if (CurrentState == GameState.Gameplay)
             {
                 SetState(GameState.Paused);
+                
             }
             else if (CurrentState == GameState.Paused)
             {

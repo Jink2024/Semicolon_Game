@@ -4,10 +4,11 @@ public class SemicolonPlacement_ : MonoBehaviour
 {
     public UI UI;
     public SemicolonPlacementBox SemicolonPlacementBox;
+	public GameStateManager GameStateManager;
 
     public void CheckSemicolonPlacement()
     {
-        if (!SemicolonPlacementBox.SemicolonInRightSpot)
+        if (!SemicolonPlacementBox.SemicolonInRightSpot && GameStateManager.CurrentState == GameState.Gameplay)
         {
             UI.SendText();
         }
