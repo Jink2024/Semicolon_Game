@@ -7,7 +7,7 @@ public class GrammarUIFactory : MonoBehaviour
 {
     [Header("UI Prefabs")]
     public GameObject wrongSpotPopupPrefab;
-    public GameObject clauseErrorPopupPrefab;
+    //public GameObject clauseErrorPopupPrefab;
 
     [Header("Canvas Parent")]
     public Transform canvasTransform; // Drag your main UI Canvas here
